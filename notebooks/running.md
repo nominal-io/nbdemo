@@ -9,7 +9,7 @@ Clone the repository, then install its dependencies with [uv](https://docs.astra
 [just](https://just.systems):
 
 ```shell
-git clone git@github.com:nominal-io/nbdemo.git
+git clone https://github.com/nominal-io/nbdemo.git
 cd nbdemo
 just install
 just notebook
@@ -43,9 +43,8 @@ Set up a working copy of the nbdemo notebooks on my machine.
 
 1. Check that git, uv (https://docs.astral.sh/uv/) and just (https://just.systems) are installed.
    Install what is missing, in the way that suits my operating system, and tell me what you installed.
-2. Clone git@github.com:nominal-io/nbdemo.git into the current folder. If I'm already inside a clone,
-   use it. If the clone fails because of SSH access, stop and tell me. Don't change my git config or
-   SSH keys.
+2. Clone https://github.com/nominal-io/nbdemo.git into the current folder. If I'm already inside a clone,
+   use it. If the clone fails, stop and tell me. Don't change my git config.
 3. In the clone, run `just install`. Fix the errors you can, and report the ones you can't.
 4. Check for a Nominal profile named `default` with `uv run nom config profile list`. If it's missing,
    don't ask me to paste an API key into this chat. Tell me to create an API key in Nominal and to run

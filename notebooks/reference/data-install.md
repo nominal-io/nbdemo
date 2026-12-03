@@ -15,14 +15,14 @@ kernelspec:
 read that format. `nbdemo` is not published to PyPI, so install it from its repository:
 
 ```bash
-pip install 'nbdemo @ git+ssh://git@github.com/nominal-io/nbdemo.git'                # paths only
-pip install 'nbdemo[med] @ git+ssh://git@github.com/nominal-io/nbdemo.git'           # + wfdb and pandas
-pip install 'nbdemo[rf] @ git+ssh://git@github.com/nominal-io/nbdemo.git'            # + numpy
-pip install 'nbdemo[aero] @ git+ssh://git@github.com/nominal-io/nbdemo.git'          # + pandas
-pip install 'nbdemo[all] @ git+ssh://git@github.com/nominal-io/nbdemo.git'
+pip install 'nbdemo @ git+https://github.com/nominal-io/nbdemo.git'                # paths only
+pip install 'nbdemo[med] @ git+https://github.com/nominal-io/nbdemo.git'           # + wfdb and pandas
+pip install 'nbdemo[rf] @ git+https://github.com/nominal-io/nbdemo.git'            # + numpy
+pip install 'nbdemo[aero] @ git+https://github.com/nominal-io/nbdemo.git'          # + pandas
+pip install 'nbdemo[all] @ git+https://github.com/nominal-io/nbdemo.git'
 ```
 
-With `uv`, use `uv add 'nbdemo[med]' --git ssh://git@github.com/nominal-io/nbdemo.git`.
+With `uv`, use `uv add 'nbdemo[med]' --git https://github.com/nominal-io/nbdemo.git`.
 Inside this repository, `uv sync` installs it with every extra.
 
 The extras set minimum versions only, such as `pandas>=2.0`, so they do not conflict with the versions your
